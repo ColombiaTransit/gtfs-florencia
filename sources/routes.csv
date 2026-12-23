@@ -1,0 +1,8 @@
+route,name,headway_min,start,end,headsign_0,headsign_1
+1,Nueva Esperanza - Villa del Recreo,20,06:00,19:00,Villa del Recreo,Nueva Esperanza
+3,Las Palmeras - Malvinas - Centro,20,06:00,19:00,Centro,Las Palmeras
+5,Las Heliconias - Galería Central,60,06:00,18:00,Galería Central,Las Heliconias
+9,CrediHogar - Galería Central,20,06:00,19:00,Galería Central,CrediHogar
+11,La Gloria - Villa Mónica,20,06:00,19:00,Villa Mónica,La Gloria
+12,El Timy - Villa Mónica,20,06:00,19:00,Villa Mónica,El Timy
+13-14,Torasso - Centro - Monserrate,20,06:00,19:00,Monserrate,Torasso
