@@ -1,0 +1,14 @@
+key,lat,lon,name,source
+ESPERANZA,1.59519,-75.59995,Nueva Esperanza,map of route 1
+ESPERANZA2,1.59614,-75.59983,Nueva Esperanza,map of route 1
+RECREO,1.63317,-75.61074,Villa del Recreo,map of route 1
+PALMERAS,1.62184,-75.58547,Las Palmeras,map of route 3 names the neighbourhood; estimate for this end
+CENTRO,1.61564,-75.61573,Centro - Plaza de Mercado La Concordia,map of route 3 and OpenStreetMap
+HELICONIAS,1.56981,-75.63885,EP Las Heliconias,map of route 5
+GALERIA,1.60856,-75.60467,Galería Central,OpenStreetMap
+CREDIHOGAR,1.62934,-75.59050,CrediHogar,map of route 9
+GLORIA,1.60487,-75.62365,La Gloria,map of route 11
+MONICA,1.59886,-75.59686,Villa Mónica,map of route 11
+TIMY,1.63174,-75.64841,El Timy,map of route 12
+TORASSO,1.62808,-75.60960,Torasso,estimate: school Antonio María Torasso 350 m away
+MONSERRATE,1.61100,-75.59386,Monserrate,estimate: school Monserrate 260 m away

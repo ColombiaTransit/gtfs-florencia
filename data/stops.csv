@@ -1,0 +1,216 @@
+stop_id,stop_name,lat,lon
+F001,Galería Central,1.608514,-75.604712
+F002,EP Las Heliconias,1.569753,-75.638783
+F003,Calle 5B con Carrera 11,1.609398,-75.605913
+F004,Calle 8 con Carrera 11,1.610576,-75.608251
+F005,Carrera 11 - Saludcoop,1.611859,-75.610681
+F006,Calle 13 con Carrera 11,1.613831,-75.61245
+F007,Calle 15 con Carrera 13,1.614955,-75.614495
+F008,Calle 18 con Carrera 13,1.617511,-75.615248
+F009,Calle 19 con Carrera 11,1.61905,-75.613733
+F010,Calle 20 con Carrera 8,1.619525,-75.611787
+F011,Calle 21 con Transversal 6,1.620499,-75.609601
+F012,Calle 21 con Carrera 9,1.620554,-75.612108
+F013,Calle 21 con Carrera 11A,1.620426,-75.614842
+F014,Calle 21 con Carrera 15,1.619645,-75.617754
+F015,Calle 20 con Transversal 20,1.62078,-75.620036
+F016,Calle 20 con Calle 25,1.620431,-75.621657
+F017,Calle 20 - cerca de Circunvalar del Hacha con Calle 26,1.61922,-75.623981
+F018,Calle 19 con Calle 20,1.617654,-75.625722
+F019,Vía a Morelia con Diagonal 27,1.615553,-75.632786
+F020,Cerca de Diagonal 6A con Transversal 25A,1.609642,-75.636195
+F021,Cerca de Vía Charco Azul con Vía a Morelia,1.60356,-75.639761
+F022,Cerca de Vía Charco Azul con Vía a Morelia,1.597206,-75.642994
+F023,Vía a Las Heliconias,1.590582,-75.64549
+F024,Vía a Las Heliconias,1.583732,-75.644584
+F025,Vía a Las Heliconias,1.576911,-75.643038
+F026,Vía a Las Heliconias,1.571367,-75.63887
+F027,Vía a Las Heliconias,1.574721,-75.641913
+F028,Vía a Las Heliconias,1.58127,-75.64455
+F029,Vía a Las Heliconias,1.588191,-75.645445
+F030,Plaza de toros de Santo Domingo,1.594979,-75.644049
+F031,Vía Charco Azul con Vía a Morelia,1.600313,-75.641136
+F032,Vía a Morelia - cerca de Diagonal 5 con Transversal 25A,1.60691,-75.638435
+F033,Vía a Morelia - cerca de Vía a Morelia con Diagonal 27,1.612108,-75.63356
+F034,Calle 19 con Calle 22,1.617848,-75.629674
+F035,Calle 20 - cerca de Circunvalar del Hacha con Calle 26,1.619302,-75.623508
+F036,Calle 20 con Calle 25,1.620333,-75.621461
+F037,Calle 20 - cerca de Calle 22 con Carrera 15,1.620901,-75.61881
+F038,Calle 21 con Carrera 14,1.61974,-75.6169
+F039,Calle 21 con Carrera 11,1.620339,-75.614223
+F040,Calle 21 con Diagonal 22,1.620315,-75.61151
+F041,Calle 20 con Carrera 10,1.619903,-75.613009
+F042,Calle 19 con Carrera 12,1.618726,-75.614925
+F043,Calle 16 con Carrera 12,1.616098,-75.614109
+F044,Calle 13 con Carrera 11,1.613724,-75.612645
+F045,Carrera 11 - Policía Nacional,1.61178,-75.610958
+F046,Calle 8 con Carrera 11,1.610343,-75.608297
+F047,Villa Mónica,1.598922,-75.596832
+F048,El Timy,1.631819,-75.648354
+F049,Calle 1A con Carrera 15,1.599894,-75.599198
+F050,Calle 1I con Carrera 15,1.602091,-75.600305
+F051,Calle 2B con Carrera 15,1.604068,-75.602222
+F052,Calle 3A con Carrera 15,1.60525,-75.603754
+F053,Calle 4A con Carrera 14,1.606744,-75.605179
+F054,Calle 5A con Carrera 11,1.609012,-75.605144
+F055,Avenida Ciudadela Siglo XXI con Calle 24,1.61886,-75.63132
+F056,Avenida Ciudadela Siglo XXI con Calle 33,1.625583,-75.63409
+F057,Calle 33B con Carrera 38,1.627593,-75.639642
+F058,Cerca de Calle 31A con Carrera 42,1.62952,-75.645299
+F059,Nueva Esperanza,1.595254,-75.599993
+F060,Villa del Recreo,1.633163,-75.610676
+F061,Calle 3 Sur con Carrera 16B,1.596886,-75.600349
+F062,Calle 2A Sur con Carrera 18,1.59745,-75.602826
+F063,Calle 1G con Carrera 18,1.6,-75.60308
+F064,Calle 2 con Carrera 18,1.602597,-75.603248
+F065,Calle 3B con Carrera 18,1.603738,-75.605152
+F066,Cerca de Calle 4A con Carrera 15,1.605081,-75.605465
+F067,Calle 21 con Carrera 13,1.620013,-75.615972
+F068,Calle 22 con Carrera 14,1.620595,-75.617031
+F069,Calle 26A con Calle 27,1.622623,-75.61701
+F070,Calle 27 con Carrera 11,1.623417,-75.614799
+F071,Calle 25 con Carrera 9,1.622781,-75.613162
+F072,Calle 24 con Carrera 7,1.622817,-75.610954
+F073,Calle 25 con Carrera 4B,1.623622,-75.608955
+F074,Calle 22 con Carrera 3B,1.623552,-75.606865
+F075,Calle 20 con Carrera 3,1.623638,-75.604888
+F076,Calle 20 con Carrera 2B,1.625514,-75.602883
+F077,Calle 24 con Carrera 1D Bis,1.627605,-75.602605
+F078,Calle 27 con Carrera 1D,1.627661,-75.604563
+F079,Carrera 3 con Carrera 3A,1.628126,-75.605907
+F080,Calle 31 con Carrera 3A,1.62955,-75.607525
+F081,Calle 33B con Carrera 3,1.630567,-75.609574
+F082,La Gloria,1.604785,-75.623652
+F083,Calle 1R con Transversal 13,1.604527,-75.601174
+F084,Calle 3 con Carrera 12,1.606445,-75.602051
+F085,Calle 3A con Carrera 11,1.607799,-75.602614
+F086,Cerca de Diagonal 7 con Transversal 25A,1.609123,-75.632885
+F087,Diagonal 8 con Transversal 25A,1.608059,-75.629578
+F088,Torasso,1.628086,-75.609596
+F089,Monserrate,1.611051,-75.593816
+F090,Cerca de Calle 35A con Carrera 3,1.628116,-75.612311
+F091,Cerca de Calle 40 con Carrera 3,1.628512,-75.614727
+F092,Cerca de Calle 41 con Carrera 3,1.629691,-75.617203
+F093,Cerca de Carrera 2A con Carrera 44,1.631108,-75.619488
+F094,Cerca de Carrera 2 con Carrera 44A,1.631918,-75.622027
+F095,Circunvalar del Hacha - cerca de Carrera 2A con Carrera 44,1.630014,-75.6236
+F096,Circunvalar del Hacha - cerca de Calle 29 con Carrera 19B,1.627929,-75.625264
+F097,Circunvalar del Hacha - cerca de Calle 29 con Carrera 20,1.625304,-75.624809
+F098,Circunvalar del Hacha - cerca de Calle 29 con Carrera 20,1.622722,-75.62388
+F099,Circunvalar del Hacha con Calle 26,1.620484,-75.622618
+F100,Calle 20 con Transversal 20,1.620587,-75.620205
+F101,Calle 20 con Calle 21,1.619501,-75.618097
+F102,Calle 5B con Carrera 11,1.609106,-75.605839
+F103,Calle 3A con Carrera 11,1.607579,-75.60268
+F104,Calle 2E con Carrera 10,1.608066,-75.60067
+F105,Calle 2A con Calle 7C,1.608947,-75.598863
+F106,Calle 2A con Carrera 7,1.610506,-75.597684
+F107,Calle 2 con Carrera 5D,1.612615,-75.596922
+F108,Sede Escuela Monserrate,1.61327,-75.595215
+F109,Cerca de Calle 3 Sur con Carrera 5,1.613959,-75.593864
+F110,Calle 4B Sur con Diagonal 4B Sur,1.611001,-75.593951
+F111,Calle 5B Sur con Carrera 6B,1.609602,-75.59321
+F112,Calle 33 con Carrera 42,1.629254,-75.642981
+F113,Calle 34 con Carrera 33,1.625778,-75.637399
+F114,Avenida Ciudadela Siglo XXI con Calle 29,1.622769,-75.632874
+F115,Calle 5 con Carrera 14,1.607025,-75.605599
+F116,Calle 3A con Carrera 15,1.605118,-75.603771
+F117,Calle 1Q con Carrera 15,1.603489,-75.60178
+F118,Calle 1G con Carrera 15,1.601378,-75.600284
+F119,Calle 2 Sur con Carrera 15,1.599395,-75.598908
+F120,Calle 6A con Carrera 21B,1.604434,-75.625977
+F121,Diagonal 7A con Transversal 25B,1.607921,-75.630173
+F122,Cerca de Diagonal 7 con Transversal 25A,1.609206,-75.632789
+F123,Vía a Morelia con Diagonal 27,1.615453,-75.63271
+F124,Calle 19 con Calle 20,1.617574,-75.625622
+F125,Calle 2C con Carrera 12A,1.605856,-75.601507
+F126,Calle 1N con Carrera 14C,1.603505,-75.601224
+F127,Calle 1 con Carrera 5D,1.612761,-75.596684
+F128,Calle 2E con Carrera 6,1.611536,-75.598885
+F129,Calle 3 con Carrera 7D,1.609874,-75.600506
+F130,Calle 3 con Carrera 10,1.608101,-75.601334
+F131,Circunvalar del Hacha con Calle 26,1.620525,-75.622499
+F132,Circunvalar del Hacha - cerca de Calle 29 con Carrera 20,1.622903,-75.623838
+F133,Circunvalar del Hacha - cerca de Calle 29 con Carrera 20,1.625469,-75.624722
+F134,Circunvalar del Hacha - cerca de Calle 29 con Carrera 19B,1.628019,-75.625107
+F135,Cerca de Carrera 2A con Carrera 44,1.630122,-75.62345
+F136,Cerca de Carrera 2 con Carrera 44A,1.631828,-75.621864
+F137,Cerca de Carrera 2A con Carrera 44,1.630923,-75.619487
+F138,Cerca de Calle 41 con Carrera 3,1.629516,-75.617141
+F139,Cerca de Calle 40 con Carrera 3,1.628344,-75.614646
+F140,Cerca de Calle 35A con Carrera 3,1.627994,-75.612171
+F141,Calle 33A con Carrera 2 Bis,1.631821,-75.608527
+F142,Calle 32 con Carrera 1C,1.631965,-75.606593
+F143,Calle 31A con Carrera 2,1.63027,-75.606403
+F144,Carrera 2A con Carrera 3,1.628246,-75.606037
+F145,Carrera 2B con Carrera 2C,1.627086,-75.604918
+F146,Calle 22 con Carrera 2B,1.625986,-75.603584
+F147,Calle 22 con Carrera 3,1.624721,-75.605754
+F148,Calle 25 con Carrera 4,1.623949,-75.607757
+F149,Calle 25 con Carrera 6,1.623489,-75.610473
+F150,Calle 25 con Carrera 9,1.622898,-75.613161
+F151,Calle 25 con Carrera 12,1.622466,-75.615744
+F152,Calle 23 con Carrera 13,1.621427,-75.61652
+F153,Calle 20 con Carrera 14,1.618976,-75.616707
+F154,Calle 2B con Carrera 16,1.603996,-75.602719
+F155,Carrera 16 - cerca de Calle 3B con Carrera 17,1.605099,-75.605232
+F156,Calle 3B con Carrera 18,1.603594,-75.605127
+F157,Calle 1K con Carrera 18,1.602099,-75.603262
+F158,Calle 1D con Carrera 18,1.599401,-75.603218
+F159,Calle 2A Sur con Carrera 17,1.597489,-75.602235
+F160,Calle 3 Sur con Carrera 16B,1.596883,-75.600457
+F161,CrediHogar,1.629342,-75.590491
+F162,Calle 18A con Transversal 6,1.619979,-75.60901
+F163,Calle 16 con Transversal 6,1.61892,-75.606641
+F164,Transversal 6 con Transversal 6B,1.616059,-75.604754
+F165,Calle 12 con Transversal 5A,1.616211,-75.602371
+F166,Calle 12 con Carrera 3A,1.617814,-75.600801
+F167,Calle 11 con Calle 9,1.617698,-75.598013
+F168,Calle 7 con Carrera 3,1.617344,-75.596666
+F169,Calle 3 con Carrera 2M,1.618145,-75.595225
+F170,Calle 3 con Carrera 2C,1.620694,-75.594261
+F171,Calle 7 con Carrera 9 Este,1.622239,-75.592806
+F172,Calle 12 con Carrera 9 Este,1.624721,-75.593387
+F173,Calle 12C con Carrera 11 Este,1.626135,-75.592316
+F174,Calle 14E con Carrera 12 Este,1.628722,-75.592073
+F175,Calle 12C con Carrera 14 Este,1.626079,-75.590594
+F176,Calle 12 con Carrera 12 Este,1.624793,-75.591869
+F177,Calle 12 con Carrera 9 Este,1.624773,-75.593551
+F178,Calle 7 con Carrera 9 Este,1.622202,-75.592928
+F179,Calle 3 con Carrera 2C,1.620731,-75.594383
+F180,Calle 3 con Carrera 2M,1.618182,-75.595339
+F181,Calle 11 con Calle 9,1.617769,-75.597886
+F182,Calle 12 con Carrera 3A,1.617919,-75.600896
+F183,Calle 12B con Carrera 3D,1.617898,-75.60253
+F184,Carrera 4 con Transversal 5A,1.618007,-75.604615
+F185,Calle 16 con Transversal 6,1.618981,-75.606446
+F186,Calle 20 con Carrera 10,1.619869,-75.61321
+F187,Calle 17 con Carrera 10,1.617534,-75.612519
+F188,Calle 16 con Carrera 12,1.616188,-75.613917
+F189,Las Palmeras,1.621562,-75.585492
+F190,Centro - Plaza de Mercado La Concordia,1.615709,-75.615747
+F191,Cerca de Calle 12A con Carrera 15 Este,1.621253,-75.587338
+F192,Cerca de Calle 7 con Carrera 10 Este,1.620738,-75.590009
+F193,Escuela Las Palmeras,1.619149,-75.591947
+F194,Cerca de Calle 1 con Carrera 2M,1.617955,-75.594119
+F195,Calle 3 Sur con Carrera 3D,1.616409,-75.59618
+F196,Calle 2J con Carrera 3D,1.615945,-75.598735
+F197,Calle 3C con Carrera 4,1.615218,-75.600762
+F198,Calle 4 con Carrera 5,1.614049,-75.60204
+F199,Colegio Jorge Isaac,1.612851,-75.603639
+F200,Cerca de Calle 6 con Carrera 10A,1.612577,-75.605472
+F201,Cerca de Transversal 6 con Transversal 6B,1.613239,-75.605952
+F202,Calle 12 - cerca de Transversal 6 con Transversal 6B,1.61527,-75.604116
+F203,Cerca de Transversal 6 con Transversal 6B,1.613828,-75.605711
+F204,Cerca de Calle 5B con Carrera 10A,1.611466,-75.605266
+F205,Calle 15 con Carrera 12,1.615119,-75.613796
+F206,Calle 4A con Carrera 10,1.609289,-75.603773
+F207,Cerca de Calle 3C con Carrera 7D,1.611296,-75.602993
+F208,Calle 4 con Carrera 5,1.61391,-75.60194
+F209,Calle 3B con Carrera 4,1.615137,-75.600537
+F210,Calle 2A con Carrera 3D,1.615698,-75.598491
+F211,Calle 3 Sur con Carrera 3D,1.616325,-75.595995
+F212,Cerca de Calle 1 con Transversal 2K,1.618007,-75.593922
+F213,Escuela Las Palmeras,1.619005,-75.591975
+F214,Cerca de Calle 7 con Carrera 10 Este,1.620615,-75.590099
+F215,Cerca de Calle 12A con Carrera 15 Este,1.621106,-75.587406
